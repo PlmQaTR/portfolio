@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portfolio</title>
+  <meta name="description" content="Portfolio of an Applied AI student at Temasek Polytechnic: AI agents, cloud apps on AWS, machine learning and IoT projects.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script>
+    // Apply the saved light/dark choice before the page draws, so it doesn't flash
+    try { var t = localStorage.getItem("theme"); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="nav">
+    <div class="nav-inner">
+      <a href="#top" class="logo" id="logo"></a>
+      <nav aria-label="Main">
+        <ul id="navLinks">
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#activities">Activities</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <button class="icon-btn" id="themeBtn" aria-label="Switch between light and dark mode">
+          <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>
+          <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg>
+        </button>
+        <button class="icon-btn menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero wrap" id="top">
+      <div class="hero-text">
+        <p class="hello" id="heroIntro"></p>
+        <h1 id="heroHeadline"></h1>
+        <p class="tagline" id="heroTagline"></p>
+        <div class="cta" id="heroCta">
+          <a href="#projects" class="btn solid">View my work</a>
+          <a href="#contact" class="btn">Get in touch</a>
+        </div>
+      </div>
+      <aside class="now" id="nowCard" aria-label="What I'm building now"></aside>
+    </section>
+
+    <section id="about" class="section wrap">
+      <h2>About me</h2>
+      <div class="about-grid">
+        <div class="about-text" id="aboutText"></div>
+        <dl class="facts" id="facts"></dl>
+      </div>
+    </section>
+
+    <section id="skills" class="section wrap">
+      <h2>Skills</h2>
+      <div class="skills-grid" id="skillsGrid"></div>
+    </section>
+
+    <section id="projects" class="section wrap">
+      <h2>Projects</h2>
+      <div class="projects" id="projectsList"></div>
+    </section>
+
+    <section id="education" class="section wrap">
+      <h2>Education</h2>
+      <ol class="timeline" id="educationList"></ol>
+    </section>
+
+    <section id="experience" class="section wrap">
+      <h2>Experience</h2>
+      <ol class="timeline" id="experienceList"></ol>
+    </section>
+
+    <section id="activities" class="section wrap">
+      <h2>Activities and volunteering</h2>
+      <div class="activities-grid" id="activitiesGrid"></div>
+    </section>
+  </main>
+
+  <footer id="contact" class="contact">
+    <div class="wrap">
+      <h2 class="contact-title">Let's talk.</h2>
+      <p class="contact-intro" id="contactIntro"></p>
+      <div class="cta" id="socials"></div>
+      <p class="fine">&copy; <span id="year"></span> <span id="footName"></span>. Built with HTML, CSS and JavaScript, hosted on GitHub Pages.</p>
+    </div>
+  </footer>
+
+  <div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="Screenshot">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Close screenshot">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+    <img id="lightboxImg" alt="">
+  </div>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
