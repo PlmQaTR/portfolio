@@ -2,7 +2,10 @@
 // You normally don't need to edit this file.
 (function () {
   var d = PORTFOLIO;
-  var $ = function (id) { return document.getElementById(id); };
+  // Look up an element by id. If it's missing, return a dummy so the rest of the page still builds.
+  var $ = function (id) {
+    return document.getElementById(id) || document.createElement("div");
+  };
 
   // Escape text so symbols like < and & show correctly and can't break the page
   function esc(s) {
