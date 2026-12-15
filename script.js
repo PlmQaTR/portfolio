@@ -29,13 +29,6 @@
     $("heroCta").insertAdjacentHTML("beforeend",
       '<a class="btn" href="' + esc(d.resumeUrl) + '" target="_blank" rel="noopener">Resume (PDF)</a>');
   }
-  if (d.now) {
-    $("nowCard").innerHTML =
-      '<p class="label"><span class="pulse" aria-hidden="true"></span>Building right now</p>' +
-      '<p class="title">' + esc(d.now.title) + "</p><p>" + esc(d.now.text) + "</p>";
-  } else {
-    $("nowCard").hidden = true;
-  }
 
   // ----- About -----
   $("aboutText").innerHTML = d.about.map(function (p) { return "<p>" + esc(p) + "</p>"; }).join("");
@@ -91,7 +84,7 @@
     if (p.live) links += '<a href="' + esc(p.live) + '" target="_blank" rel="noopener">Try it live</a>';
     var body =
       '<div class="project-body">' +
-        '<p class="context">' + esc(p.context) + (p.status ? '<span class="wip">' + esc(p.status) + "</span>" : "") + "</p>" +
+        '<p class="context">' + esc(p.context) + "</p>" +
         "<h3>" + esc(p.title) + "</h3>" +
         p.description.map(function (t) { return "<p>" + esc(t) + "</p>"; }).join("") +
         tags(p.tags) +

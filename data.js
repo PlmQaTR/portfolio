@@ -18,10 +18,6 @@ const PORTFOLIO = {
     "Applied AI student at Temasek Polytechnic. I build working AI and cloud applications end to end: a model or an agent, turned into something people can actually use.",
   resumeUrl: "", // add a PDF file name here to show the Resume buttons again
 
-  now: {
-    title: "HeatGuard",
-    text: "A wearable that warns outdoor workers about heat stress and alerts someone if they collapse. Built on an M5Core2 with AWS IoT Core.",
-  },
 
   about: [
     "I'm studying for a Diploma in Applied Artificial Intelligence at Temasek Polytechnic, and I plan to go on to a degree in AI or Computer Science.",
@@ -135,29 +131,6 @@ const PORTFOLIO = {
           { title: "Get recommendations", text: "Groq suggests products based on the cart" },
           { title: "Check out", text: "Pay with a NETS QR code" },
           { title: "Track the order", text: "Notifications when the order status changes" },
-        ],
-      },
-    },
-    {
-      title: "HeatGuard",
-      context: "IoT module, Solo, due Feb 2027",
-      status: "In progress",
-      description: [
-        "A wearable heat-stress and collapse alert for outdoor workers. The M5Core2 reads the worker's conditions and sends them to AWS, and an alert goes out if something is wrong.",
-      ],
-      tags: ["M5Core2", "AWS IoT Core", "Lambda", "DynamoDB", "SNS"],
-      repo: "", // add once the code is uploaded: https://github.com/PlmQaTR/heatguard
-      live: "",
-      images: [],
-      how: {
-        title: "Planned data flow",
-        type: "flow",
-        steps: [
-          { title: "Sense", text: "M5Core2 worn by the worker collects readings" },
-          { title: "Send", text: "Data goes to AWS IoT Core over MQTT" },
-          { title: "Check", text: "Lambda looks for heat stress or a fall" },
-          { title: "Store", text: "Readings are saved in DynamoDB" },
-          { title: "Alert", text: "SNS notifies a supervisor", gate: true },
         ],
       },
     },
