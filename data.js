@@ -225,7 +225,7 @@ const PORTFOLIO = {
 
   contact: {
     intro: "Have an internship, a project or a question? I'd love to hear from you.",
-    email: "royneo787@gmail.com",
+    email: "", // add an email address here to show the "Email me" button
     github: "https://github.com/PlmQaTR",
     linkedin: "https://www.linkedin.com/in/roy-neo-5700ab368",
   },
